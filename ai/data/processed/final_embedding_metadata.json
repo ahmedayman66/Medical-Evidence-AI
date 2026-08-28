@@ -1,0 +1,9 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "embedding_dimension": 1024,
+  "num_chunks": 107,
+  "normalized": true,
+  "similarity": "cosine",
+  "source_chunks": "C:\\Users\\Nour Soft\\OneDrive\\Desktop\\AI Hacation\\Final Project\\ai\\data\\processed\\chunks.jsonl",
+  "created_at": "2026-08-25T12:37:31Z"
+}

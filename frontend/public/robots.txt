@@ -1,0 +1,3 @@
+# Robots.txt for medical-evidence-rag
+User-agent: *
+Allow: /

@@ -1,0 +1,34 @@
+documents:
+
+  nice_ng136:
+
+    in_scope:
+      - [5, 24]
+
+    supporting:
+      - [3, 4]
+      - [25, 26]
+      - [31, 48]
+
+    out_of_scope:
+      - [1, 2]
+      - [27, 30]
+      - [49, 52]
+
+
+  who_hypertension:
+
+    in_scope:
+      - [9, 11]
+      - [19, 32]
+      - [38, 41]
+
+    supporting:
+      - [13, 14]
+
+    out_of_scope:
+      - [1, 8]
+      - [12, 12]
+      - [15, 18]
+      - [33, 37]
+      - [42, 61]

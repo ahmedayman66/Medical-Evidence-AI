@@ -1,0 +1,77 @@
+# Medical Evidence RAG — Centralized Configuration
+# Single Source of Truth for Day 2 Frozen Pipeline & Day 3 Preparation
+
+project:
+  name: "medical-evidence-rag"
+  version: "1.0.0"
+  domain: "Adult Primary Hypertension"
+  guidelines:
+    - name: "NICE NG136"
+      organization: "National Institute for Health and Care Excellence (NICE)"
+      title: "Hypertension in adults: diagnosis and management"
+      url: "https://www.nice.org.uk/guidance/ng136"
+    - name: "WHO Hypertension Guideline"
+      organization: "World Health Organization (WHO)"
+      title: "Guideline for the pharmacological treatment of hypertension in adults"
+      url: "https://www.who.int/publications/i/item/9789240033986"
+
+paths:
+  raw_dir: "ai/data/raw"
+  processed_dir: "ai/data/processed"
+  reports_dir: "ai/data/processed/reports"
+  eval_file: "ai/eval/retrieval_eval.json"
+  pages_file: "ai/data/processed/pages.jsonl"
+  page_inventory_file: "ai/data/processed/page_inventory.csv"
+  section_segments_file: "ai/data/processed/section_segments.jsonl"
+  chunks_file: "ai/data/processed/chunks.jsonl"
+  embeddings_file: "ai/data/processed/final_embeddings.npz"
+  embedding_metadata_file: "ai/data/processed/final_embedding_metadata.json"
+  chroma_db_dir: "ai/data/chroma_db"
+
+
+ingestion:
+  scope_config: "ai/configs/scope.yaml"
+  page_scope_config: "ai/configs/page_scope.yaml"
+
+  chunking:
+    config_name: "K_400_700_800_75"
+    min_tokens: 400
+    target_tokens: 700
+    max_tokens: 800
+    overlap_tokens: 75
+
+embeddings:
+  model_name: "BAAI/bge-m3"
+  dimension: 1024
+  normalize_embeddings: true
+  similarity_metric: "cosine"
+  batch_size: 16
+
+retrieval:
+  dense:
+    top_k: 8
+  bm25:
+    version: 2
+    k1: 1.5
+    b: 0.75
+    title_weight: 0.5
+    top_k: 8
+  rrf:
+    k: 60
+    candidate_top_k: 8
+  reranker:
+    model_name: "BAAI/bge-reranker-v2-m3"
+    metadata_aware: true
+    recommendation_boost: 0.08
+    final_top_k: 3
+    batch_size: 16
+
+evaluation:
+  p3_weight: 0.60
+  p5_weight: 0.40
+  en_weight: 0.50
+  ar_weight: 0.50
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"

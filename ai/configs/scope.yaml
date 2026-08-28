@@ -1,0 +1,33 @@
+project:
+  name: "Hypertension Evidence Assistant"
+
+clinical_scope:
+  population: "Adults"
+  condition: "Primary hypertension"
+  focus:
+    - "Blood pressure measurement"
+    - "Hypertension diagnosis"
+    - "Cardiovascular risk assessment"
+    - "Pharmacological treatment"
+    - "Blood pressure targets"
+    - "Treatment monitoring"
+
+out_of_scope:
+  - "Pediatric hypertension"
+  - "Hypertension in pregnancy"
+  - "General medical diagnosis"
+  - "Personalized prescription"
+  - "Diseases unrelated to hypertension"
+
+documents:
+  - id: "nice_ng136"
+    file: "nice_ng136.pdf"
+    organization: "NICE"
+    title: "Hypertension in adults: diagnosis and management"
+    source_url: "https://www.nice.org.uk/guidance/ng136"
+
+  - id: "who_hypertension"
+    file: "who_hypertension.pdf"
+    organization: "WHO"
+    title: "Guideline for the pharmacological treatment of hypertension in adults"
+    source_url: "https://www.who.int/publications/i/item/9789240033986"

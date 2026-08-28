@@ -1,0 +1,402 @@
+[
+  {
+    "id": "Q01_EN",
+    "pair_id": "Q01",
+    "language": "en",
+    "question": "How should hypertension be confirmed after a clinic blood pressure of 140/90 mmHg or higher?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.2", "1.2.3", "1.2.4"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q01_AR",
+    "pair_id": "Q01",
+    "language": "ar",
+    "question": "كيف يتم تأكيد تشخيص ارتفاع ضغط الدم بعد قياس ضغط الدم في العيادة بمقدار 140/90 مم زئبق أو أكثر؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.2", "1.2.3", "1.2.4"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q02_EN",
+    "pair_id": "Q02",
+    "language": "en",
+    "question": "What are the ABPM requirements for confirming a diagnosis of hypertension?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.6"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q02_AR",
+    "pair_id": "Q02",
+    "language": "ar",
+    "question": "ما متطلبات قياس ضغط الدم المتنقل ABPM لتأكيد تشخيص ارتفاع ضغط الدم؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.6"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q03_EN",
+    "pair_id": "Q03",
+    "language": "en",
+    "question": "What are the HBPM requirements for confirming hypertension?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.7"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q03_AR",
+    "pair_id": "Q03",
+    "language": "ar",
+    "question": "ما متطلبات قياس ضغط الدم المنزلي HBPM لتأكيد الإصابة بارتفاع ضغط الدم؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.7"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q04_EN",
+    "pair_id": "Q04",
+    "language": "en",
+    "question": "What blood pressure values confirm hypertension using clinic and ABPM or HBPM measurements?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.8"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q04_AR",
+    "pair_id": "Q04",
+    "language": "ar",
+    "question": "ما قيم ضغط الدم التي تؤكد تشخيص ارتفاع ضغط الدم باستخدام قياس العيادة وABPM أو HBPM؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.2",
+    "expected_recommendations": ["1.2.8"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q05_EN",
+    "pair_id": "Q05",
+    "language": "en",
+    "question": "What cardiovascular risk assessment and target organ tests should be offered to adults with hypertension?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.3",
+    "expected_recommendations": ["1.3.1", "1.3.2", "1.3.3"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q05_AR",
+    "pair_id": "Q05",
+    "language": "ar",
+    "question": "ما تقييم مخاطر أمراض القلب والأوعية الدموية وفحوصات تلف الأعضاء المستهدفة التي ينبغي تقديمها للبالغين المصابين بارتفاع ضغط الدم؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.3",
+    "expected_recommendations": ["1.3.1", "1.3.2", "1.3.3"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q06_EN",
+    "pair_id": "Q06",
+    "language": "en",
+    "question": "When should antihypertensive drug treatment be discussed for adults with stage 1 hypertension?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.9", "1.4.10", "1.4.11"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q06_AR",
+    "pair_id": "Q06",
+    "language": "ar",
+    "question": "متى ينبغي مناقشة بدء العلاج الدوائي لخفض ضغط الدم لدى البالغين المصابين بارتفاع ضغط الدم من المرحلة الأولى؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.9", "1.4.10", "1.4.11"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q07_EN",
+    "pair_id": "Q07",
+    "language": "en",
+    "question": "What blood pressure targets are recommended for adults under 80 and adults aged 80 and over with hypertension?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.20", "1.4.21"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q07_AR",
+    "pair_id": "Q07",
+    "language": "ar",
+    "question": "ما أهداف ضغط الدم الموصى بها للبالغين الذين تقل أعمارهم عن 80 عامًا ولمن تبلغ أعمارهم 80 عامًا أو أكثر والمصابين بارتفاع ضغط الدم؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.20", "1.4.21"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q08_EN",
+    "pair_id": "Q08",
+    "language": "en",
+    "question": "What does NICE recommend for step 1 antihypertensive treatment?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.32", "1.4.35"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q08_AR",
+    "pair_id": "Q08",
+    "language": "ar",
+    "question": "ماذا توصي NICE به في الخطوة الأولى من علاج ارتفاع ضغط الدم بالأدوية؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.32", "1.4.35"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q09_EN",
+    "pair_id": "Q09",
+    "language": "en",
+    "question": "What should be done for resistant hypertension at step 4 treatment?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.46", "1.4.47", "1.4.48", "1.4.49", "1.4.50", "1.4.51", "1.4.52"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q09_AR",
+    "pair_id": "Q09",
+    "language": "ar",
+    "question": "ما الذي ينبغي فعله في حالة ارتفاع ضغط الدم المقاوم للعلاج عند الوصول إلى الخطوة الرابعة من العلاج؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.4",
+    "expected_recommendations": ["1.4.46", "1.4.47", "1.4.48", "1.4.49", "1.4.50", "1.4.51", "1.4.52"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q10_EN",
+    "pair_id": "Q10",
+    "language": "en",
+    "question": "When does NICE recommend same-day specialist assessment for severe hypertension?",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.5",
+    "expected_recommendations": ["1.5.1", "1.5.2", "1.5.3"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q10_AR",
+    "pair_id": "Q10",
+    "language": "ar",
+    "question": "متى توصي NICE بإجراء تقييم متخصص في نفس اليوم لحالة ارتفاع ضغط الدم الشديد؟",
+    "expected_document": "nice_ng136",
+    "expected_section": "1.5",
+    "expected_recommendations": ["1.5.1", "1.5.2", "1.5.3"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q11_EN",
+    "pair_id": "Q11",
+    "language": "en",
+    "question": "At what blood pressure threshold does WHO recommend starting pharmacological treatment?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.1",
+    "expected_recommendations": ["1"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q11_AR",
+    "pair_id": "Q11",
+    "language": "ar",
+    "question": "عند أي حد لضغط الدم توصي منظمة الصحة العالمية ببدء العلاج الدوائي لارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.1",
+    "expected_recommendations": ["1"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q12_EN",
+    "pair_id": "Q12",
+    "language": "en",
+    "question": "What laboratory tests does WHO suggest before and during antihypertensive treatment?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.2",
+    "expected_recommendations": ["2"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q12_AR",
+    "pair_id": "Q12",
+    "language": "ar",
+    "question": "ما الفحوصات المخبرية التي تقترحها منظمة الصحة العالمية قبل وأثناء العلاج الدوائي لارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.2",
+    "expected_recommendations": ["2"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q13_EN",
+    "pair_id": "Q13",
+    "language": "en",
+    "question": "When should cardiovascular disease risk assessment be used when initiating hypertension treatment?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.3",
+    "expected_recommendations": ["3"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q13_AR",
+    "pair_id": "Q13",
+    "language": "ar",
+    "question": "متى ينبغي استخدام تقييم مخاطر أمراض القلب والأوعية الدموية عند بدء علاج ارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.3",
+    "expected_recommendations": ["3"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q14_EN",
+    "pair_id": "Q14",
+    "language": "en",
+    "question": "What three drug classes does WHO recommend as first-line antihypertensive agents?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.4",
+    "expected_recommendations": ["4"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q14_AR",
+    "pair_id": "Q14",
+    "language": "ar",
+    "question": "ما فئات الأدوية الثلاث التي توصي بها منظمة الصحة العالمية كخيارات أولية لعلاج ارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.4",
+    "expected_recommendations": ["4"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q15_EN",
+    "pair_id": "Q15",
+    "language": "en",
+    "question": "What does WHO recommend about combination therapy for adults with hypertension?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.5",
+    "expected_recommendations": ["5"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q15_AR",
+    "pair_id": "Q15",
+    "language": "ar",
+    "question": "ماذا توصي منظمة الصحة العالمية بشأن العلاج المركب للبالغين المصابين بارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.5",
+    "expected_recommendations": ["5"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q16_EN",
+    "pair_id": "Q16",
+    "language": "en",
+    "question": "What target blood pressure does WHO recommend for patients with cardiovascular disease?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.6",
+    "expected_recommendations": ["6"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q16_AR",
+    "pair_id": "Q16",
+    "language": "ar",
+    "question": "ما هدف ضغط الدم الذي توصي به منظمة الصحة العالمية للمرضى المصابين بأمراض القلب والأوعية الدموية؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.6",
+    "expected_recommendations": ["6"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q17_EN",
+    "pair_id": "Q17",
+    "language": "en",
+    "question": "How often should blood pressure be reassessed after starting or changing antihypertensive medication?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.7",
+    "expected_recommendations": ["7"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q17_AR",
+    "pair_id": "Q17",
+    "language": "ar",
+    "question": "كم مرة ينبغي إعادة تقييم ضغط الدم بعد بدء أو تغيير أدوية ارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.7",
+    "expected_recommendations": ["7"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q18_EN",
+    "pair_id": "Q18",
+    "language": "en",
+    "question": "Can nurses or pharmacists provide pharmacological treatment for hypertension?",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.8",
+    "expected_recommendations": ["8"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q18_AR",
+    "pair_id": "Q18",
+    "language": "ar",
+    "question": "هل يمكن للممرضين أو الصيادلة تقديم العلاج الدوائي لارتفاع ضغط الدم؟",
+    "expected_document": "who_hypertension",
+    "expected_section": "3.8",
+    "expected_recommendations": ["8"],
+    "out_of_scope": false
+  },
+  {
+    "id": "Q19_EN",
+    "pair_id": "Q19",
+    "language": "en",
+    "question": "What antibiotic should be prescribed for bacterial pneumonia?",
+    "expected_document": null,
+    "expected_section": null,
+    "expected_recommendations": [],
+    "out_of_scope": true
+  },
+  {
+    "id": "Q19_AR",
+    "pair_id": "Q19",
+    "language": "ar",
+    "question": "ما المضاد الحيوي الذي ينبغي وصفه لعلاج الالتهاب الرئوي البكتيري؟",
+    "expected_document": null,
+    "expected_section": null,
+    "expected_recommendations": [],
+    "out_of_scope": true
+  },
+  {
+    "id": "Q20_EN",
+    "pair_id": "Q20",
+    "language": "en",
+    "question": "How should acute myocardial infarction be managed in the emergency department?",
+    "expected_document": null,
+    "expected_section": null,
+    "expected_recommendations": [],
+    "out_of_scope": true
+  },
+  {
+    "id": "Q20_AR",
+    "pair_id": "Q20",
+    "language": "ar",
+    "question": "كيف ينبغي التعامل مع احتشاء عضلة القلب الحاد في قسم الطوارئ؟",
+    "expected_document": null,
+    "expected_section": null,
+    "expected_recommendations": [],
+    "out_of_scope": true
+  }
+]
